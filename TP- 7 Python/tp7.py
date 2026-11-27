@@ -9,6 +9,17 @@ def exo1(ventes={"Dupont":14, "Hervy":19, "Geoffroy":15, "Layec":21}):
         if j > max_:
             max_ = j
             bestseller = i
-    print(f"Le total des ventes est de {compteur} et le meilleurs vendeur est {bestseller} avec {max_} ventes")
     return compteur, bestseller
-exo1()
+#print(exo1())
+
+chaine = """213615200;BESNIER;JEAN
+213565488;DUPOND;MARC
+214665555;DURAND;JULIE"""
+def exo2(txt):
+    dico = {}
+    for ligne in txt.split("\n"):
+        nid, nom, prenom = ligne.split(";")
+        #print(nid, nom, prenom)
+        dico[nid] = (nom, prenom)
+    print(dico)
+exo2(chaine)
