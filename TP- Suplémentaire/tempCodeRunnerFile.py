@@ -1,0 +1,1 @@
+.QtWidgets import QApplication, QGraphicsScene, QGraphicsView
